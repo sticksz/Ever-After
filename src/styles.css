@@ -47,14 +47,14 @@ button { color: inherit; }
   z-index: 3;
 }
 .page-header { position: relative; inset: auto; width: 100%; background: var(--cream); }
-.brand { display: flex; align-items: center; gap: 5px; color: var(--green); font-family: var(--serif); font-size: 24px; letter-spacing: -.08em; }
-.brand .heart-icon { width: 17px; height: 17px; color: var(--gold); }
+.brand { display: flex; align-items: center; gap: 5px; color: var(--green); font-family: var(--serif); font-size: 24px; letter-spacing: -.08em; transition: transform .25s ease; }
+.brand .heart-icon { width: 17px; height: 17px; color: var(--gold); transition: transform .3s ease; }
 .brand i { color: var(--gold); font-style: normal; }
 .nav { display: flex; align-items: center; gap: clamp(24px, 3.2vw, 52px); }
-.nav a { font-size: 11px; letter-spacing: .06em; transition: color .2s ease; }
+.nav a { font-size: 11px; letter-spacing: .06em; transition: color .2s ease, transform .2s ease; }
 .nav a:hover, .footer-bottom a:hover { color: #a47d35; }
 .nav .nav-rsvp { display: flex; align-items: center; gap: 8px; color: var(--green); }
-.nav-rsvp .heart-icon { width: 15px; height: 15px; color: var(--gold); }
+.nav-rsvp .heart-icon { width: 15px; height: 15px; color: var(--gold); transition: transform .3s ease; }
 .arrow { width: 17px; height: 17px; flex: 0 0 auto; }
 .arrow-diagonal { transform: rotate(-45deg); }
 .menu-toggle { display: none; }
@@ -82,7 +82,7 @@ button { color: inherit; }
 .hero-message { margin: 32px 0 25px; color: #66756c; font-family: var(--serif); font-size: 15px; line-height: 1.8; }
 .hero-date { display: flex; gap: 12px; align-items: center; margin: 0 0 31px; color: var(--green); font-size: 9px; letter-spacing: .045em; white-space: nowrap; }
 .hero-date > i { width: 3px; height: 3px; display: block; border-radius: 50%; background: var(--gold); }
-.button { display: inline-flex; min-height: 50px; justify-content: center; align-items: center; gap: 25px; padding: 0 21px; border: 1px solid transparent; font-size: 10px; letter-spacing: .09em; transition: background .2s ease, color .2s ease, transform .2s ease; cursor: pointer; }
+.button { display: inline-flex; min-height: 50px; justify-content: center; align-items: center; gap: 25px; padding: 0 21px; border: 1px solid transparent; font-size: 10px; letter-spacing: .09em; transition: background .2s ease, color .2s ease, transform .25s ease, box-shadow .25s ease; cursor: pointer; }
 .button:hover { transform: translateY(-2px); }
 .button-dark { color: white; background: var(--green); }
 .button-dark:hover { background: #124a34; }
@@ -148,7 +148,7 @@ button { color: inherit; }
 .meta-label { color: #9a9c8e; font-size: 8px; letter-spacing: .09em; text-transform: uppercase; }
 .event-value { min-width: 0; overflow-wrap: anywhere; }
 .event-value small { color: #8b9188; font-size: 9px; }
-.text-link { display: inline-flex; align-items: center; gap: 8px; padding: 0 0 5px; border: 0; border-bottom: 1px solid var(--gold); background: transparent; color: var(--green); font-size: 9px; letter-spacing: .06em; cursor: pointer; }
+.text-link { display: inline-flex; align-items: center; gap: 8px; padding: 0 0 5px; border: 0; border-bottom: 1px solid var(--gold); background: transparent; color: var(--green); font-size: 9px; letter-spacing: .06em; cursor: pointer; transition: color .2s ease; }
 .event-card .text-link { margin-top: 9px; }
 .text-link:hover { color: #987638; }
 .event-note { display: flex; align-items: center; justify-content: center; gap: 13px; margin-top: 29px; color: #788177; font-family: var(--serif); font-size: 12px; font-style: italic; line-height: 1.6; text-align: left; }
@@ -158,7 +158,7 @@ button { color: inherit; }
 .countdown-banner { min-height: 275px; display: flex; align-items: center; justify-content: space-between; gap: 40px; padding: 65px max(11%, calc((100% - 1090px) / 2)); background: var(--green); color: var(--cream); }
 .eyebrow-light { color: rgba(255, 248, 238, .65); }
 .countdown-banner h2 { margin: 13px 0 0; color: var(--cream); font-size: clamp(32px, 4vw, 49px); }
-.banner-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 21px; padding-bottom: 5px; border-bottom: 1px solid var(--gold); color: var(--cream); font-size: 9px; letter-spacing: .06em; }
+.banner-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 21px; padding-bottom: 5px; border-bottom: 1px solid var(--gold); color: var(--cream); font-size: 9px; letter-spacing: .06em; transition: color .2s ease; }
 .banner-link:hover { color: var(--gold); }
 .countdown-banner .countdown { gap: clamp(20px, 3vw, 48px); }
 .countdown-banner .count-number { font-size: 41px; }
@@ -177,7 +177,7 @@ button { color: inherit; }
 .hero-portrait > img { transition: transform 1.2s cubic-bezier(.2,.7,.2,1); }
 .hero-portrait:hover > img { transform: scale(1.025); }
 .gallery-item::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(6, 25, 16, .28), transparent 34%); pointer-events: none; }
-.gallery-item > span { position: absolute; z-index: 1; bottom: 14px; left: 16px; color: rgba(255, 248, 238, .95); font-family: var(--serif); font-size: 12px; }
+.gallery-item > span { position: absolute; z-index: 1; bottom: 14px; left: 16px; color: rgba(255, 248, 238, .95); font-family: var(--serif); font-size: 12px; transition: transform .3s ease; }
 .lightbox { position: fixed; inset: 0; z-index: 10; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 52px 7vw; background: rgba(5, 25, 17, .96); animation: fade-in .2s ease both; }
 .lightbox > img { max-width: 100%; max-height: calc(100vh - 130px); object-fit: contain; }
 .lightbox > span { color: rgba(255, 248, 238, .75); font-size: 10px; letter-spacing: .04em; }
@@ -225,11 +225,31 @@ button { color: inherit; }
 .footer-name { color: var(--green); font-family: var(--script); font-size: 44px; }
 .footer-name i { color: var(--gold); font-style: normal; }
 .footer-top > .heart-icon { width: 27px; height: 27px; color: var(--gold); }
-.footer-top > a { color: #778177; font-size: 9px; }
+.footer-top > a { color: #778177; font-size: 9px; transition: color .2s ease, transform .2s ease; }
 .footer-bottom { display: flex; justify-content: space-between; gap: 20px; padding-top: 19px; border-top: 1px solid #ded8cb; color: #878d83; font-size: 8px; letter-spacing: .03em; }
 .footer-love { font-family: var(--serif); font-size: 11px; font-style: italic; }
 .footer-bottom > div { display: flex; gap: 17px; }
 .footer-bottom a { transition: color .2s ease; }
+
+@media (hover: hover) {
+  .brand:hover { transform: translateY(-2px); }
+  .brand:hover .heart-icon { transform: rotate(-12deg) scale(1.15); }
+  .nav a:not(.nav-rsvp):hover { transform: translateY(-2px); }
+  .nav-rsvp:hover .heart-icon { transform: scale(1.2) rotate(-10deg); }
+  .button:hover { box-shadow: 0 7px 18px rgba(6, 30, 18, .14); }
+  .button .arrow, .text-link .arrow, .banner-link .arrow, .rsvp-email .arrow { transition: transform .25s ease; }
+  .button:hover .arrow:not(.arrow-diagonal), .text-link:hover .arrow:not(.arrow-diagonal), .banner-link:hover .arrow:not(.arrow-diagonal), .rsvp-email:hover .arrow:not(.arrow-diagonal) { transform: translateX(4px); }
+  .button:hover .arrow-diagonal, .text-link:hover .arrow-diagonal, .banner-link:hover .arrow-diagonal, .rsvp-email:hover .arrow-diagonal { transform: translate(3px, -3px) rotate(-45deg); }
+  .event-card { transition: background-color .25s ease; }
+  .event-card:hover { background-color: rgba(255, 248, 238, .55); }
+  .event-number { transition: color .25s ease, transform .25s ease; }
+  .event-card:hover .event-number { color: #a47d35; transform: translateY(-2px); }
+  .gallery-item:hover > span { transform: translateY(-3px); }
+  .hero-portrait:hover .portrait-stamp { transform: rotate(0) scale(1.04); }
+  .attendance-option { transition: border-color .2s ease, background .2s ease, transform .2s ease; }
+  .attendance-option:hover { transform: translateY(-2px); }
+  .footer-top > a:hover { color: #a47d35; transform: translateY(-2px); }
+}
 
 @keyframes rise-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes portrait-in { from { opacity: .7; transform: scale(1.025); } to { opacity: 1; transform: scale(1); } }
